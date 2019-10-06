@@ -1,0 +1,1 @@
+This Repo is for enabling Passwordless auth between the VMs. Have provided the config format for reference.
